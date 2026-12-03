@@ -389,9 +389,9 @@
     "Vittorio Veneto",
     "Voghera"
   ],
-  "last_run": "2026-12-02T10:02:46Z",
-  "runs": 86,
-  "new_total": 322,
+  "last_run": "2026-12-03T14:25:41Z",
+  "runs": 87,
+  "new_total": 323,
   "enrich_total": 20,
   "ciclo": 3,
   "_nota": "Ciclo 3 avviato il 2026-10-22: SCANSIONE REGIONALE (config.json scan_mode=regioni) su tutte le 20 regioni, copre tutti i comuni italiani; restrizione email sempre attiva. 'done' = coda citta' (cicli 1-2, completata: stato finale ciclo 2 in state/progress_ciclo2_completato.json); avanzamento regionale in 'regioni'.",
@@ -402,7 +402,13 @@
       "Lazio",
       "Sicilia",
       "Veneto",
-      "Piemonte"
+      "Piemonte",
+      "Emilia-Romagna",
+      "Puglia",
+      "Toscana",
+      "Calabria",
+      "Sardegna",
+      "Liguria"
     ],
     "ciclo": 6,
     "started_at": "2026-12-02T09:53:22Z",

@@ -1837,3 +1837,15 @@
 
 **Bilancio**: 6 regioni ok, 584 schede con email, 2 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 6/20.
 
+## Giro regionale del 2026-12-03T14:15:48Z (run_20261203_141548_2784, passaggio 6)
+| Regione | Elementi | Senza comune | Nuovi | Gia' noti / integrati | Esito |
+|---|---|---|---|---|---|
+| Emilia-Romagna | 80 | 44 | 0 | 80 (0 integrati) | ok |
+| Puglia | 40 | 18 | 0 | 40 (0 integrati) | ok |
+| Toscana | 60 | 21 | 1 | 59 (0 integrati) | ok |
+| Calabria | 1 | 0 | 0 | 1 (0 integrati) | ok |
+| Sardegna | 6 | 5 | 0 | 6 (0 integrati) | ok |
+| Liguria | 45 | 29 | 0 | 45 (0 integrati) | ok |
+
+**Bilancio**: 6 regioni ok, 232 schede con email, 1 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 12/20.
+
