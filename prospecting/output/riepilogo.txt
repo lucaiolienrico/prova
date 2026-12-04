@@ -1,16 +1,16 @@
 PETNOTE PROSPECTING - RIEPILOGO AUTOMATICO
-Generato: 2026-12-03 14:25
+Generato: 2026-12-04 09:36
 ============================================================
 *** RESTRIZIONE EMAIL ATTIVA: questo database contiene SOLO ***
-*** contatti con indirizzo email (558 su 1710 schede note). ***
+*** contatti con indirizzo email (560 su 1712 schede note). ***
 
-Prospect totali: .............. 558 (manuali 48, H24 510)
-Con contatto diretto ......... 558 (100%)
-Con sito web ................. 456
-Shortlist A+/A/B ............. 337
+Prospect totali: .............. 560 (manuali 48, H24 512)
+Con contatto diretto ......... 560 (100%)
+Con sito web ................. 458
+Shortlist A+/A/B ............. 339
 Comuni/localita' distinti .... 230
 
-PRIORITA': A+=7, A=59, B=271, C=193, D=28
+PRIORITA': A+=7, A=59, B=273, C=193, D=28
 
 PER REGIONE:
   Lombardia              153
@@ -22,8 +22,8 @@ PER REGIONE:
   Toscana                34
   Puglia                 28
   Liguria                20
+  Marche                 19
   Sicilia                19
-  Marche                 17
   Friuli-Venezia Giulia  16
   Abruzzo                15
   Campania               11
@@ -36,7 +36,7 @@ PER REGIONE:
   Basilicata             1
 
 PER CATEGORIA:
-  Veterinari                                     221
+  Veterinari                                     223
   Pet shop                                       123
   Rifugi per animali                             79
   Allevatori                                     36
