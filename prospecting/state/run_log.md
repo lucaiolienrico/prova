@@ -1861,3 +1861,11 @@
 
 **Bilancio**: 6 regioni ok, 142 schede con email, 2 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 18/20.
 
+## Giro regionale del 2026-12-04T20:09:44Z (run_20261204_200944_0fd4, passaggio 6)
+| Regione | Elementi | Senza comune | Nuovi | Gia' noti / integrati | Esito |
+|---|---|---|---|---|---|
+| Molise | 0 | 0 | 0 | 0 (0 integrati) | ok |
+| Valle d'Aosta/Vallée d'Aoste | 4 | 4 | 0 | 4 (0 integrati) | ok |
+
+**Bilancio**: 2 regioni ok, 4 schede con email, 0 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 20/20.
+
