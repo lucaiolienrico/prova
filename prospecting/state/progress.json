@@ -389,8 +389,8 @@
     "Vittorio Veneto",
     "Voghera"
   ],
-  "last_run": "2026-12-12T09:09:45Z",
-  "runs": 90,
+  "last_run": "2026-12-13T03:48:23Z",
+  "runs": 91,
   "new_total": 326,
   "enrich_total": 20,
   "ciclo": 3,
@@ -402,7 +402,13 @@
       "Lazio",
       "Sicilia",
       "Veneto",
-      "Piemonte"
+      "Piemonte",
+      "Emilia-Romagna",
+      "Puglia",
+      "Toscana",
+      "Calabria",
+      "Sardegna",
+      "Liguria"
     ],
     "ciclo": 7,
     "started_at": "2026-12-12T09:00:27Z",
