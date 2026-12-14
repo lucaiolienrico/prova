@@ -389,8 +389,8 @@
     "Vittorio Veneto",
     "Voghera"
   ],
-  "last_run": "2026-12-13T20:50:24Z",
-  "runs": 92,
+  "last_run": "2026-12-14T11:54:41Z",
+  "runs": 93,
   "new_total": 326,
   "enrich_total": 20,
   "ciclo": 3,
@@ -414,10 +414,12 @@
       "Friuli-Venezia Giulia",
       "Trentino-Alto Adige/Südtirol",
       "Umbria",
-      "Basilicata"
+      "Basilicata",
+      "Molise",
+      "Valle d'Aosta/Vallée d'Aoste"
     ],
     "ciclo": 7,
     "started_at": "2026-12-12T09:00:27Z",
-    "completed_at": null
+    "completed_at": "2026-12-14T11:54:41Z"
   }
 }

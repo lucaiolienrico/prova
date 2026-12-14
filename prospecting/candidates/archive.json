@@ -20029,8 +20029,8 @@
     "_archive_id": 574,
     "_found_at": "2026-09-05T14:23:11Z",
     "_wave": "run_20260905_141949_56d1",
-    "_site_checked_at": "2026-12-10T21:43:11Z",
-    "_site_result": "errore: <urlopen error timed out>"
+    "_site_checked_at": "2026-12-14T11:54:51Z",
+    "_site_result": "nessuna email"
   },
   {
     "n": "Protezione Animali Legnano ODV",
@@ -30493,8 +30493,8 @@
     "_archive_id": 872,
     "_found_at": "2026-09-11T15:41:16Z",
     "_wave": "run_20260911_153803_a2f5",
-    "_site_checked_at": "2026-12-10T21:43:13Z",
-    "_site_result": "errore: <urlopen error timed out>"
+    "_site_checked_at": "2026-12-14T11:54:55Z",
+    "_site_result": "nessuna email"
   },
   {
     "n": "Calipet",
@@ -45314,8 +45314,8 @@
     "_archive_id": 1272,
     "_found_at": "2026-11-10T19:13:07Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-10T21:43:24Z",
-    "_site_result": "errore: <urlopen error [Errno 101] Network is unreachable>"
+    "_site_checked_at": "2026-12-14T11:54:43Z",
+    "_site_result": "nessuna email"
   },
   {
     "n": "MySocialPet Store",
@@ -46832,8 +46832,8 @@
     "_archive_id": 1309,
     "_found_at": "2026-11-10T19:13:07Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-10T21:43:19Z",
-    "_site_result": "errore: <urlopen error timed out>"
+    "_site_checked_at": "2026-12-14T11:54:44Z",
+    "_site_result": "nessuna email"
   },
   {
     "n": "Allevamento Del Seprio",
@@ -47514,8 +47514,8 @@
     "_archive_id": 1326,
     "_found_at": "2026-11-10T19:15:40Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-10T21:43:27Z",
-    "_site_result": "errore: <urlopen error timed out>"
+    "_site_checked_at": "2026-12-14T11:54:58Z",
+    "_site_result": "nessuna email"
   },
   {
     "n": "La Ciotola d'Oro",
@@ -49293,7 +49293,7 @@
     "_archive_id": 1370,
     "_found_at": "2026-11-10T19:18:41Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-10T21:43:15Z",
+    "_site_checked_at": "2026-12-14T11:54:41Z",
     "_site_result": "bloccato: dns: [Errno -2] Name or service not known"
   },
   {
