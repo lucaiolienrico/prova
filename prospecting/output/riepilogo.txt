@@ -1,48 +1,48 @@
 PETNOTE PROSPECTING - RIEPILOGO AUTOMATICO
-Generato: 2026-12-15 09:15
+Generato: 2026-12-16 05:27
 ============================================================
 *** RESTRIZIONE EMAIL ATTIVA: questo database contiene SOLO ***
-*** contatti con indirizzo email (561 su 1713 schede note). ***
+*** contatti con indirizzo email (572 su 1713 schede note). ***
 
-Prospect totali: .............. 561 (manuali 48, H24 513)
-Con contatto diretto ......... 561 (100%)
-Con sito web ................. 459
-Shortlist A+/A/B ............. 340
-Comuni/localita' distinti .... 230
+Prospect totali: .............. 572 (manuali 48, H24 524)
+Con contatto diretto ......... 572 (100%)
+Con sito web ................. 470
+Shortlist A+/A/B ............. 344
+Comuni/localita' distinti .... 231
 
-PRIORITA': A+=7, A=59, B=274, C=193, D=28
+PRIORITA': A+=7, A=59, B=278, C=199, D=29
 
 PER REGIONE:
   Lombardia              154
   Lazio                  56
-  Emilia-Romagna         45
+  Emilia-Romagna         50
   Piemonte               45
   Veneto                 41
   Trentino-Alto Adige/Südtirol 37
   Toscana                34
   Puglia                 28
-  Liguria                20
+  Liguria                24
   Marche                 19
   Sicilia                19
   Friuli-Venezia Giulia  16
   Abruzzo                15
   Campania               11
+  Sardegna               5
   Umbria                 5
   Molise                 4
-  Sardegna               4
+  Valle d'Aosta/Vallée d'Aoste 3
   Calabria               3
-  Valle d'Aosta/Vallée d'Aoste 2
   (senza regione)        2
   Basilicata             1
 
 PER CATEGORIA:
-  Veterinari                                     224
-  Pet shop                                       123
-  Rifugi per animali                             79
-  Allevatori                                     36
+  Veterinari                                     227
+  Pet shop                                       128
+  Rifugi per animali                             80
+  Allevatori                                     37
   Pensioni per animali                           31
   Toelettature                                   30
-  Educatori cinofili                             12
+  Educatori cinofili                             13
   Ambulatori veterinari                          6
   Associazioni animaliste                        6
   Centri cinofili                                3

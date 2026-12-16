@@ -7306,7 +7306,7 @@
     "_found_at": "2026-09-01T12:53:31Z",
     "_wave": "run_20260901_124409_27db",
     "_updated_at": "2026-09-01T12:53:31Z",
-    "_site_checked_at": "2026-11-15T18:04:17Z",
+    "_site_checked_at": "2026-12-16T05:27:17Z",
     "_site_result": "nessuna email"
   },
   {
@@ -9635,8 +9635,8 @@
     "_archive_id": 276,
     "_found_at": "2026-09-01T20:23:24Z",
     "_wave": "run_20260901_202145_e0d2",
-    "_site_checked_at": "2026-11-15T18:04:16Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:12Z",
+    "_site_result": "robots.txt vieta"
   },
   {
     "n": "La Castellina",
@@ -14649,7 +14649,7 @@
     "_found_at": "2026-09-03T10:32:31Z",
     "_wave": "run_20260903_102844_2722",
     "_updated_at": "2026-11-23T05:02:07Z",
-    "_site_checked_at": "2026-11-15T18:03:49Z",
+    "_site_checked_at": "2026-12-16T05:26:54Z",
     "_site_result": "email gia' presente su altra scheda"
   },
   {
@@ -28523,8 +28523,8 @@
     "_archive_id": 816,
     "_found_at": "2026-09-10T20:17:30Z",
     "_wave": "run_20260910_201654_1851",
-    "_site_checked_at": "2026-11-15T18:04:19Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:24Z",
+    "_site_result": "errore: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
     "n": "Centro veterinario cesanese",
@@ -49049,7 +49049,7 @@
     "_archive_id": 1364,
     "_found_at": "2026-11-10T19:18:41Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-11-15T18:04:23Z",
+    "_site_checked_at": "2026-12-16T05:27:19Z",
     "_site_result": "nessuna email"
   },
   {
@@ -49905,8 +49905,8 @@
     "_archive_id": 1385,
     "_found_at": "2026-11-10T19:20:25Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-11-15T18:04:32Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:29Z",
+    "_site_result": "errore: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
     "n": "Italy Petshop",
@@ -51077,7 +51077,7 @@
     "reg": "Emilia-Romagna",
     "addr": null,
     "site": "https://www.stucchiandrea.com/",
-    "email": null,
+    "email": "andrea@stucchiandrea.com",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -51095,13 +51095,15 @@
     "lat": 44.6544515,
     "lon": 10.3131751,
     "other": "OSM: amenity=veterinary",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (https://www.stucchiandrea.com/contatti/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1415,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:50Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:05Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:05Z",
+    "email_src": "https://www.stucchiandrea.com/contatti/"
   },
   {
     "n": "Dr. Bernhard Muller",
@@ -51213,7 +51215,7 @@
     "_archive_id": 1418,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:50Z",
+    "_site_checked_at": "2026-12-16T05:26:55Z",
     "_site_result": "robots.txt vieta"
   },
   {
@@ -51298,7 +51300,7 @@
     "_archive_id": 1420,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:52Z",
+    "_site_checked_at": "2026-12-16T05:26:57Z",
     "_site_result": "nessuna email"
   },
   {
@@ -51453,7 +51455,7 @@
     "_archive_id": 1424,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:55Z",
+    "_site_checked_at": "2026-12-16T05:27:02Z",
     "_site_result": "nessuna email"
   },
   {
@@ -51492,7 +51494,7 @@
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
     "_updated_at": "2026-11-15T17:56:03Z",
-    "_site_checked_at": "2026-11-15T18:03:51Z",
+    "_site_checked_at": "2026-12-16T05:26:59Z",
     "_site_result": "nessuna email"
   },
   {
@@ -51527,7 +51529,7 @@
     "_archive_id": 1426,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:51Z",
+    "_site_checked_at": "2026-12-16T05:26:57Z",
     "_site_result": "nessuna email"
   },
   {
@@ -51539,7 +51541,7 @@
     "reg": "Emilia-Romagna",
     "addr": "Via Antonio Allegri 199, 41124",
     "site": "https://graffieimpronte.it/",
-    "email": null,
+    "email": "graffieimpronte@libero.it",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -51560,13 +51562,15 @@
     "lat": 44.6363016,
     "lon": 10.9112282,
     "other": "OSM: shop=pet",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto.",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Email ricavata dal sito ufficiale (https://graffieimpronte.it/chi-siamo-toelettatura-pet-prodotti-per-animali/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1427,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:51Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:11Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:11Z",
+    "email_src": "https://graffieimpronte.it/chi-siamo-toelettatura-pet-prodotti-per-animali/"
   },
   {
     "n": "Villavet",
@@ -51657,7 +51661,7 @@
     "reg": "Emilia-Romagna",
     "addr": "Via Modena 265",
     "site": "https://www.villaggionatura.com/",
-    "email": null,
+    "email": "servizioclienti@villaggionatura.com",
     "tel": "+39053254876",
     "ig": null,
     "fb": null,
@@ -51679,13 +51683,15 @@
     "lat": 44.8474301,
     "lon": 11.5820585,
     "other": "OSM: opening_hours=Mo-Sa 09:00-13:00,15:00-19:00, shop=pet",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (https://www.villaggionatura.com/shop/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1430,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:52Z",
-    "_site_result": "robots.txt vieta"
+    "_site_checked_at": "2026-12-16T05:26:59Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:26:59Z",
+    "email_src": "https://www.villaggionatura.com/shop/"
   },
   {
     "n": "CRAS Centro recupero animali selvatici",
@@ -51738,7 +51744,7 @@
     "reg": "Emilia-Romagna",
     "addr": "Via del Passero 2, 47923",
     "site": "https://agricasapetgarden.com/",
-    "email": null,
+    "email": "rimini@agricasapetgarden.com",
     "tel": "+39 0541 78 0620",
     "ig": null,
     "fb": null,
@@ -51761,13 +51767,15 @@
     "lat": 44.0520992,
     "lon": 12.5588009,
     "other": "OSM: shop=pet",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto.",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Email ricavata dal sito ufficiale (https://agricasapetgarden.com/contatti/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1432,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:03:53Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:01Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:01Z",
+    "email_src": "https://agricasapetgarden.com/contatti/"
   },
   {
     "n": "Acquario",
@@ -51894,7 +51902,7 @@
     "reg": "Emilia-Romagna",
     "addr": "Via Ugo Bassi 33",
     "site": "https://centroveterinariosantarcangelo.com/",
-    "email": null,
+    "email": "cvsantarcangelo@gmail.com",
     "tel": "+39 0541 623523",
     "ig": null,
     "fb": null,
@@ -51914,13 +51922,15 @@
     "lat": 44.0616518,
     "lon": 12.4536717,
     "other": "OSM: amenity=veterinary",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (https://centroveterinariosantarcangelo.com/dove-siamo/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1436,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:01Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:17Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:17Z",
+    "email_src": "https://centroveterinariosantarcangelo.com/dove-siamo/"
   },
   {
     "n": "Tutto Zoo Magasin",
@@ -52079,7 +52089,7 @@
     "_archive_id": 1440,
     "_found_at": "2026-11-15T17:56:03Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:05Z",
+    "_site_checked_at": "2026-12-16T05:27:08Z",
     "_site_result": "nessuna email"
   },
   {
@@ -52571,8 +52581,8 @@
     "_archive_id": 1452,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:03Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:11Z",
+    "_site_result": "errore: The read operation timed out"
   },
   {
     "n": "Canile comunale di San Giorgio",
@@ -52610,8 +52620,8 @@
     "_archive_id": 1453,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:03Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:01Z",
+    "_site_result": "errore: HTTP 404"
   },
   {
     "n": "Pelosetti Pet Shop",
@@ -52650,7 +52660,7 @@
     "_archive_id": 1454,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:08Z",
+    "_site_checked_at": "2026-12-16T05:27:08Z",
     "_site_result": "nessuna email"
   },
   {
@@ -52687,7 +52697,7 @@
     "_archive_id": 1455,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:03Z",
+    "_site_checked_at": "2026-12-16T05:27:00Z",
     "_site_result": "nessuna email"
   },
   {
@@ -52971,7 +52981,7 @@
     "_archive_id": 1462,
     "_found_at": "2026-11-15T17:59:05Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:08Z",
+    "_site_checked_at": "2026-12-16T05:27:07Z",
     "_site_result": "nessuna email"
   },
   {
@@ -53328,7 +53338,7 @@
     "_archive_id": 1471,
     "_found_at": "2026-11-15T17:59:05Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:11Z",
+    "_site_checked_at": "2026-12-16T05:27:07Z",
     "_site_result": "nessuna email"
   },
   {
@@ -53541,7 +53551,7 @@
     "_archive_id": 1476,
     "_found_at": "2026-11-15T17:59:05Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:13Z",
+    "_site_checked_at": "2026-12-16T05:27:12Z",
     "_site_result": "nessuna email"
   },
   {
@@ -53588,7 +53598,7 @@
     "reg": "Sardegna",
     "addr": null,
     "site": "https://www.gattisupallosu.org",
-    "email": null,
+    "email": "coloniafelinasupallosu@gmail.com",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -53608,13 +53618,15 @@
     "lat": 40.0489692,
     "lon": 8.4034198,
     "other": "OSM: amenity=animal_shelter",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (https://www.gattisupallosu.org/dove-siamo/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1478,
     "_found_at": "2026-11-15T18:02:22Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:11Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:15Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:15Z",
+    "email_src": "https://www.gattisupallosu.org/dove-siamo/"
   },
   {
     "n": "Rifugio La Cuccia",
@@ -53665,7 +53677,7 @@
     "reg": "Liguria",
     "addr": "Via dei Partigiani 10, 17017",
     "site": "https://www.ruffinopetgarden.com/",
-    "email": null,
+    "email": "info@ruffinopetgarden.com",
     "tel": "+39 019 564015",
     "ig": null,
     "fb": null,
@@ -53687,13 +53699,15 @@
     "lat": 44.3651049,
     "lon": 8.2062067,
     "other": "OSM: shop=pet",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto.",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Email ricavata dal sito ufficiale (https://ruffinopetgarden.com/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1480,
     "_found_at": "2026-11-15T18:03:47Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:12Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:17Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:17Z",
+    "email_src": "https://ruffinopetgarden.com/"
   },
   {
     "n": "CTO Vet - Centro Traumatologico Ortopedico Veterinario",
@@ -53749,7 +53763,7 @@
     "reg": "Liguria",
     "addr": null,
     "site": "https://www.clinicavetarenzano.com/",
-    "email": null,
+    "email": "infovet.arenzano@gmail.com",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -53768,13 +53782,15 @@
     "lat": 44.4032739,
     "lon": 8.6773116,
     "other": "OSM: amenity=veterinary",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (https://www.clinicavetarenzano.com/chi-siamo/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1482,
     "_found_at": "2026-11-15T18:03:47Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:12Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:17Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:17Z",
+    "email_src": "https://www.clinicavetarenzano.com/chi-siamo/"
   },
   {
     "n": "Canile e gattile \"Il rifugio\"",
@@ -54027,7 +54043,7 @@
     "_archive_id": 1488,
     "_found_at": "2026-11-15T18:03:47Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:14Z",
+    "_site_checked_at": "2026-12-16T05:27:09Z",
     "_site_result": "robots.txt vieta"
   },
   {
@@ -54039,7 +54055,7 @@
     "reg": "Liguria",
     "addr": null,
     "site": "http://www.acquadellaroccia.it/",
-    "email": null,
+    "email": "info@acquadellaroccia.it",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -54057,13 +54073,15 @@
     "lat": 44.4517213,
     "lon": 9.0227451,
     "other": "OSM: amenity=animal_breeding",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (http://www.acquadellaroccia.it/index.php/contatti): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1489,
     "_found_at": "2026-11-15T18:03:47Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:20Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:44Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:44Z",
+    "email_src": "http://www.acquadellaroccia.it/index.php/contatti"
   },
   {
     "n": "SKADOG Attività Cinofile",
@@ -54074,7 +54092,7 @@
     "reg": "Liguria",
     "addr": null,
     "site": "http://www.attivitacinofileskadog.it/",
-    "email": null,
+    "email": "skadoggenova@gmail.com",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -54093,13 +54111,15 @@
     "lat": 44.2734452,
     "lon": 9.4745862,
     "other": "OSM: amenity=animal_training",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (http://attivitacinofileskadog.it/contatti/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1490,
     "_found_at": "2026-11-15T18:03:47Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-11-15T18:04:14Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:17Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:17Z",
+    "email_src": "http://attivitacinofileskadog.it/contatti/"
   },
   {
     "n": "Pet Mania",
@@ -54710,7 +54730,7 @@
     "_archive_id": 1505,
     "_found_at": "2026-11-15T22:26:06Z",
     "_wave": "run_20261115_222018_b135",
-    "_site_checked_at": "2026-11-15T22:38:46Z",
+    "_site_checked_at": "2026-12-16T05:27:26Z",
     "_site_result": "nessuna email"
   },
   {
@@ -54903,7 +54923,7 @@
     "_archive_id": 1510,
     "_found_at": "2026-11-15T22:27:20Z",
     "_wave": "run_20261115_222018_b135",
-    "_site_checked_at": "2026-11-15T22:38:40Z",
+    "_site_checked_at": "2026-12-16T05:27:18Z",
     "_site_result": "robots.txt vieta"
   },
   {
@@ -55027,7 +55047,7 @@
     "_archive_id": 1513,
     "_found_at": "2026-11-15T22:27:20Z",
     "_wave": "run_20261115_222018_b135",
-    "_site_checked_at": "2026-11-15T22:38:44Z",
+    "_site_checked_at": "2026-12-16T05:27:20Z",
     "_site_result": "nessuna email"
   },
   {
@@ -55187,7 +55207,7 @@
     "_archive_id": 1517,
     "_found_at": "2026-11-15T22:27:20Z",
     "_wave": "run_20261115_222018_b135",
-    "_site_checked_at": "2026-11-15T22:38:47Z",
+    "_site_checked_at": "2026-12-16T05:27:21Z",
     "_site_result": "nessuna email"
   },
   {
@@ -55317,7 +55337,7 @@
     "reg": "Valle d'Aosta/Vallée d'Aoste",
     "addr": null,
     "site": "https://www.icanidiorione.com/",
-    "email": null,
+    "email": "icanidiorione@gmail.com",
     "tel": "377 311 4978",
     "ig": null,
     "fb": null,
@@ -55335,13 +55355,15 @@
     "lat": 45.7175734,
     "lon": 7.2383359,
     "other": "OSM: shop=pet",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente).",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Comune non indicato in OSM (addr:city assente). Email ricavata dal sito ufficiale (https://icanidiorione.com/contatti/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1521,
     "_found_at": "2026-11-16T04:08:01Z",
     "_wave": "run_20261116_040537_9734",
-    "_site_checked_at": "2026-11-16T04:08:06Z",
-    "_site_result": "nessuna email"
+    "_site_checked_at": "2026-12-16T05:27:28Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-16T05:27:28Z",
+    "email_src": "https://icanidiorione.com/contatti/"
   },
   {
     "n": "Ambulatorio Veterinario Dott Gagliardi",
