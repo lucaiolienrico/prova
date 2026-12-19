@@ -28497,7 +28497,7 @@
     "reg": "Lombardia",
     "addr": "Via Milano 95, 20811",
     "site": "https://www.veterinariopozzi.it/",
-    "email": null,
+    "email": "info@petsalute.it",
     "tel": null,
     "ig": null,
     "fb": null,
@@ -28518,13 +28518,15 @@
     "lat": 45.6211964,
     "lon": 9.1504257,
     "other": "OSM: amenity=veterinary",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto.",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Email ricavata dal sito ufficiale (https://petsalute.it/): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 816,
     "_found_at": "2026-09-10T20:17:30Z",
     "_wave": "run_20260910_201654_1851",
-    "_site_checked_at": "2026-12-16T05:27:24Z",
-    "_site_result": "errore: <urlopen error [Errno 101] Network is unreachable>"
+    "_site_checked_at": "2026-12-19T11:17:58Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-19T11:17:58Z",
+    "email_src": "https://petsalute.it/"
   },
   {
     "n": "Centro veterinario cesanese",
@@ -49905,8 +49907,8 @@
     "_archive_id": 1385,
     "_found_at": "2026-11-10T19:20:25Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-16T05:27:29Z",
-    "_site_result": "errore: <urlopen error [Errno 101] Network is unreachable>"
+    "_site_checked_at": "2026-12-19T11:18:06Z",
+    "_site_result": "errore: The read operation timed out"
   },
   {
     "n": "Italy Petshop",
@@ -52550,7 +52552,7 @@
     "reg": "Puglia",
     "addr": "Viale Gino Priolo 55, 70128",
     "site": "https://www.guapopetshop.it/",
-    "email": null,
+    "email": "info@guapopetshop.it",
     "tel": "+39 080 237 1016",
     "ig": null,
     "fb": null,
@@ -52576,13 +52578,15 @@
     "lat": 41.1523583,
     "lon": 16.7642854,
     "other": "OSM: opening_hours=Mo-We 09:00-13:00,17:00-20:00; Th 09:00-13:00; Fr 09:00-13:00,17:00-20:00; Sa 09:00-13:00; Su off, shop=pet",
-    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto.",
+    "notes": "Fonte OpenStreetMap (ODbL). Dati di contatto come mappati in OSM: verificare prima di un eventuale contatto. Email ricavata dal sito ufficiale (https://www.guapopet-shop.com/contact): verificare prima del contatto.",
     "_system": "automatica",
     "_archive_id": 1452,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-12-16T05:27:11Z",
-    "_site_result": "errore: The read operation timed out"
+    "_site_checked_at": "2026-12-19T11:18:01Z",
+    "_site_result": "email",
+    "_updated_at": "2026-12-19T11:18:01Z",
+    "email_src": "https://www.guapopet-shop.com/contact"
   },
   {
     "n": "Canile comunale di San Giorgio",
@@ -52620,7 +52624,7 @@
     "_archive_id": 1453,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-12-16T05:27:01Z",
+    "_site_checked_at": "2026-12-19T11:17:55Z",
     "_site_result": "errore: HTTP 404"
   },
   {
