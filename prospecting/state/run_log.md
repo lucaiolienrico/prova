@@ -1944,3 +1944,15 @@
 - Sardegna: confine non trovato
 - Liguria: confine non trovato
 
+## Giro regionale del 2026-12-22T05:26:55Z (run_20261222_052655_4dd4, passaggio 8)
+| Regione | Elementi | Senza comune | Nuovi | Gia' noti / integrati | Esito |
+|---|---|---|---|---|---|
+| Emilia-Romagna | 81 | 45 | 0 | 81 (1 integrati) | ok |
+| Puglia | 40 | 18 | 0 | 40 (0 integrati) | ok |
+| Toscana | 61 | 22 | 0 | 61 (0 integrati) | ok |
+| Sardegna | 6 | 5 | 0 | 6 (0 integrati) | ok |
+| Liguria | 45 | 29 | 0 | 45 (0 integrati) | ok |
+| Marche | 29 | 13 | 0 | 29 (0 integrati) | ok |
+
+**Bilancio**: 6 regioni ok, 262 schede con email, 0 nuove, 1 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 13/20.
+
