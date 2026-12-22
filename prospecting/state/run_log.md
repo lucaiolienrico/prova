@@ -1956,3 +1956,15 @@
 
 **Bilancio**: 6 regioni ok, 262 schede con email, 0 nuove, 1 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 13/20.
 
+## Giro regionale del 2026-12-22T22:39:47Z (run_20261222_223947_6696, passaggio 8)
+| Regione | Elementi | Senza comune | Nuovi | Gia' noti / integrati | Esito |
+|---|---|---|---|---|---|
+| Abruzzo | 27 | 9 | 0 | 27 (0 integrati) | ok |
+| Friuli-Venezia Giulia | 30 | 15 | 0 | 30 (0 integrati) | ok |
+| Trentino-Alto Adige/Südtirol | 51 | 23 | 0 | 51 (0 integrati) | ok |
+| Umbria | 6 | 2 | 0 | 6 (0 integrati) | ok |
+| Basilicata | 1 | 0 | 0 | 1 (0 integrati) | ok |
+| Molise | 0 | 0 | 0 | 0 (0 integrati) | ok |
+
+**Bilancio**: 6 regioni ok, 115 schede con email, 0 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 19/20.
+
