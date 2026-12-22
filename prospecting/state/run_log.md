@@ -1925,3 +1925,22 @@
 
 **Bilancio**: 6 regioni ok, 588 schede con email, 2 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 6/20.
 
+## Giro regionale del 2026-12-21T23:56:55Z (run_20261221_235655_6484, passaggio 8)
+| Regione | Elementi | Senza comune | Nuovi | Gia' noti / integrati | Esito |
+|---|---|---|---|---|---|
+| Emilia-Romagna | - | - | - | - | confine non trovato |
+| Puglia | - | - | - | - | confine non trovato |
+| Toscana | - | - | - | - | confine non trovato |
+| Calabria | 1 | 0 | 0 | 1 (0 integrati) | ok |
+| Sardegna | - | - | - | - | confine non trovato |
+| Liguria | - | - | - | - | confine non trovato |
+
+**Bilancio**: 1 regioni ok, 1 schede con email, 0 nuove, 0 integrate, 5 regioni fallite (ritentate al prossimo giro), regioni completate 7/20.
+
+**Regioni fallite (ritentate al prossimo giro):**
+- Emilia-Romagna: confine non trovato
+- Puglia: confine non trovato
+- Toscana: confine non trovato
+- Sardegna: confine non trovato
+- Liguria: confine non trovato
+
