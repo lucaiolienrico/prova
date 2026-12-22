@@ -49907,8 +49907,8 @@
     "_archive_id": 1385,
     "_found_at": "2026-11-10T19:20:25Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-19T11:18:06Z",
-    "_site_result": "errore: The read operation timed out"
+    "_site_checked_at": "2026-12-22T14:16:36Z",
+    "_site_result": "nessuna email"
   },
   {
     "n": "Italy Petshop",
@@ -52624,7 +52624,7 @@
     "_archive_id": 1453,
     "_found_at": "2026-11-15T17:57:34Z",
     "_wave": "run_20261115_175419_7d05",
-    "_site_checked_at": "2026-12-19T11:17:55Z",
+    "_site_checked_at": "2026-12-22T14:16:27Z",
     "_site_result": "errore: HTTP 404"
   },
   {
