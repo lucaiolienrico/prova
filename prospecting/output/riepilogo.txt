@@ -1,5 +1,5 @@
 PETNOTE PROSPECTING - RIEPILOGO AUTOMATICO
-Generato: 2026-12-29 22:57
+Generato: 2026-12-30 04:25
 ============================================================
 *** RESTRIZIONE EMAIL ATTIVA: questo database contiene SOLO ***
 *** contatti con indirizzo email (576 su 1715 schede note). ***
@@ -7,10 +7,10 @@ Generato: 2026-12-29 22:57
 Prospect totali: .............. 576 (manuali 48, H24 528)
 Con contatto diretto ......... 576 (100%)
 Con sito web ................. 473
-Shortlist A+/A/B ............. 346
+Shortlist A+/A/B ............. 347
 Comuni/localita' distinti .... 233
 
-PRIORITA': A+=7, A=60, B=279, C=201, D=29
+PRIORITA': A+=7, A=60, B=280, C=200, D=29
 
 PER REGIONE:
   Lombardia              157

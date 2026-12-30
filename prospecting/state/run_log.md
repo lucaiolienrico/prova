@@ -1975,3 +1975,15 @@
 
 **Bilancio**: 1 regioni ok, 4 schede con email, 0 nuove, 0 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 20/20.
 
+## Giro regionale del 2026-12-30T04:25:27Z (run_20261230_042527_c8ff, passaggio 9)
+| Regione | Elementi | Senza comune | Nuovi | Gia' noti / integrati | Esito |
+|---|---|---|---|---|---|
+| Lombardia | 247 | 81 | 0 | 247 (1 integrati) | ok |
+| Campania | 22 | 7 | 0 | 22 (0 integrati) | ok |
+| Lazio | 75 | 31 | 0 | 75 (1 integrati) | ok |
+| Sicilia | 64 | 50 | 0 | 64 (0 integrati) | ok |
+| Veneto | 67 | 24 | 0 | 67 (0 integrati) | ok |
+| Piemonte | 113 | 69 | 0 | 113 (0 integrati) | ok |
+
+**Bilancio**: 6 regioni ok, 588 schede con email, 0 nuove, 2 integrate, 0 regioni fallite (ritentate al prossimo giro), regioni completate 6/20.
+

@@ -47939,7 +47939,7 @@
     "city": null,
     "prov": null,
     "reg": "Lazio",
-    "addr": null,
+    "addr": "Via di Torrenova 166/C, 00133",
     "site": "www.acodeunite.it",
     "email": null,
     "tel": "+39 06 2004617",
@@ -47965,7 +47965,8 @@
     "_found_at": "2026-11-10T19:15:40Z",
     "_wave": "run_20261110_191123_47e4",
     "_site_checked_at": "2026-12-28T04:06:28Z",
-    "_site_result": "bloccato: dns: [Errno -2] Name or service not known"
+    "_site_result": "bloccato: dns: [Errno -2] Name or service not known",
+    "_updated_at": "2026-12-30T04:25:33Z"
   },
   {
     "n": "Fish Ball",
@@ -49295,7 +49296,7 @@
     "_archive_id": 1370,
     "_found_at": "2026-11-10T19:18:41Z",
     "_wave": "run_20261110_191123_47e4",
-    "_site_checked_at": "2026-12-27T03:43:03Z",
+    "_site_checked_at": "2026-12-30T04:25:42Z",
     "_site_result": "bloccato: dns: [Errno -2] Name or service not known"
   },
   {
@@ -55876,7 +55877,7 @@
     "city": null,
     "prov": null,
     "reg": "Lombardia",
-    "addr": null,
+    "addr": "Via Valmora 28, 24030",
     "site": null,
     "email": "soffiodipelo@gmail.com",
     "tel": "+39 347 314 6465",
@@ -55908,6 +55909,7 @@
     "_system": "automatica",
     "_archive_id": 1534,
     "_found_at": "2026-12-21T13:57:06Z",
-    "_wave": "run_20261221_135515_5b37"
+    "_wave": "run_20261221_135515_5b37",
+    "_updated_at": "2026-12-30T04:25:28Z"
   }
 ]
